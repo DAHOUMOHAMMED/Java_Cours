@@ -1,0 +1,31 @@
+# ===== Fichiers compilés Java =====
+*.class
+*.jar
+*.war
+
+# ===== Maven : dossier de compilation =====
+target/
+
+# ===== NetBeans =====
+nbproject/private/
+nbbuild/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+.nb-gradle/
+
+# ===== IntelliJ / Eclipse / VS Code (si tu changes d'IDE un jour) =====
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# ===== Fichiers de log et temporaires =====
+*.log
+*.tmp
+
+# ===== Windows =====
+Thumbs.db
+desktop.ini
