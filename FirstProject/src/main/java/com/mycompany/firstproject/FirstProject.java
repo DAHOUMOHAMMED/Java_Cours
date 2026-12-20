@@ -16,20 +16,25 @@ public class FirstProject {
     public static void main(String[] args)
     {
         Scanner in = new Scanner(System.in).useLocale(Locale.US);
-        //System.out.println("Enter Number :");
-        /*
-        float n1,n2;
         
-        System.out.print("Please enter the first number :   ");
-        n1 = in.nextFloat();
+        int num=0;
+        System.out.print("please enter a number : ");
+        num = in.nextInt();
         
-        System.out.print("Please enter the second number :  ");
-        n2 = in.nextFloat();
+        if(num < 0)
+        {
+            System.out.printf("num %d is a negatif number",num);
+        }
         
-        System.out.printf("Number1 = %.2f ; Number2 = %.2f" , n1 , n2);
-        */
-        System.out.print("Enter value for s:");
-        String S1 = in.nextLine();
-        System.out.printf("S1 = %S%n", S1);
+        else if(num > 0)
+        {
+            System.out.printf("num %d is a positif number",num);
+        }
+        
+        else
+        {
+            System.out.printf("num %d is Equal to 0",num);
+        }
+        
     }
 }
