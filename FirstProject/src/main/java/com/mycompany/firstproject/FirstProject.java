@@ -4,6 +4,9 @@
 
 package com.mycompany.firstproject;
 
+import java.util.Scanner;
+import java.util.Locale;
+
 /**
  *
  * @author fuji
@@ -12,14 +15,21 @@ public class FirstProject {
 
     public static void main(String[] args)
     {
-        int x=1 , y;
-        y = ++x * x++;
-        int k =5;
+        Scanner in = new Scanner(System.in).useLocale(Locale.US);
+        //System.out.println("Enter Number :");
+        /*
+        float n1,n2;
         
-        k += 5;
+        System.out.print("Please enter the first number :   ");
+        n1 = in.nextFloat();
         
-        System.out.println("x = " + x);
-        System.out.println("y = " + y);
-        System.out.println("k = " + k);
+        System.out.print("Please enter the second number :  ");
+        n2 = in.nextFloat();
+        
+        System.out.printf("Number1 = %.2f ; Number2 = %.2f" , n1 , n2);
+        */
+        System.out.print("Enter value for s:");
+        String S1 = in.nextLine();
+        System.out.printf("S1 = %S%n", S1);
     }
 }
