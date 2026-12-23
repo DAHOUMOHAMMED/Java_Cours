@@ -17,24 +17,13 @@ public class FirstProject {
     {
         Scanner in = new Scanner(System.in).useLocale(Locale.US);
         
-        int num=0;
-        System.out.print("please enter a number : ");
-        num = in.nextInt();
+        int mark=0;
+        System.out.print("please enter Your grade : ");
+        mark = in.nextInt();
         
-        if(num < 0)
-        {
-            System.out.printf("num %d is a negatif number",num);
-        }
+        String Result = (mark >= 90 && mark <= 100)? "grade A" : (mark >= 80 && mark < 90) ? "grade B" : 
+               (mark >= 70 && mark < 80) ? "grade C" : (mark >= 60 && mark < 70) ? "grade D" : "fail";
         
-        else if(num > 0)
-        {
-            System.out.printf("num %d is a positif number",num);
-        }
-        
-        else
-        {
-            System.out.printf("num %d is Equal to 0",num);
-        }
-        
+        System.out.println(Result);
     }
 }
