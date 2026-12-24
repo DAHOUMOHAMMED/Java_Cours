@@ -4,8 +4,8 @@
 
 package com.mycompany.firstproject;
 
-import java.util.Scanner;
 import java.util.Locale;
+import java.util.Scanner;
 
 /**
  *
@@ -15,12 +15,24 @@ public class FirstProject {
 
     public static void main(String[] args)
     {
-        int count = 5;
+        Scanner in = new Scanner(System.in).useLocale(Locale.US);
         
-        while(count-- >= 1)
+        float sum = 0;
+        float grade =0;
+        int count =0;
+        
+        while(grade != -1)
         {
-            System.out.println("count = " + count);
+            System.out.print("Enter grade # " + (count+1) + " : ");
+            grade = in.nextFloat();
+            
+            if(grade != -1)
+            {
+                sum += grade;
+                count++;
+            }
             
         }
+        System.out.println("Average = " + sum/count);
     }
 }
