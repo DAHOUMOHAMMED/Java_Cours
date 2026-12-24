@@ -15,16 +15,12 @@ public class FirstProject {
 
     public static void main(String[] args)
     {
-        Scanner in = new Scanner(System.in);
-        System.out.println("Please enter day number : ");
-        int day = in.nextInt();
-         
+        int count = 5;
         
-        switch (day)
+        while(count-- >= 1)
         {
-        case 1, 2, 3, 4, 5 -> System.out.println("weekday");
-        case 6, 7          -> System.out.println("weekend");
-        default            -> System.out.println("there is a problem !!");
+            System.out.println("count = " + count);
+            
         }
     }
 }
