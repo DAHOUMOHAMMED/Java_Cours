@@ -13,18 +13,13 @@ import java.util.Scanner;
  */
 public class FirstProject {
 
+    static int smallestNumber(int n1 , int n2 , int n3)
+    {
+        return ((n1 < n2)&&(n1 < n3)) ? n1 : (n2 < n3) ? n2 : n3 ;
+    }
     public static void main(String[] args)
     {
-        Scanner in = new Scanner(System.in).useLocale(Locale.US);
-        System.out.print("Please enter a number : ");
-        int num = in.nextInt();
-        int fac = 1;
         
-        for (int j = 1; j <= num; j++)
-        {
-            fac *= j;           
-        }
-        
-        System.out.println("fac = " + fac);  
+        System.out.println("the smallest number is : " + smallestNumber(102,-8 ,4));  
     }
 }
