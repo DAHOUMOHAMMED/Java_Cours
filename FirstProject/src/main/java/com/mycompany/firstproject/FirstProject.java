@@ -20,20 +20,11 @@ public class FirstProject {
         int day = in.nextInt();
          
         
-        switch(day)
+        switch (day)
         {
-            case 1:
-            case 2:
-            case 3:
-            case 4:
-            case 5:
-                System.out.println("weekday");
-                break;
-            case 6:
-            case 7:
-                System.out.println("weekend");
-                break;
-            
+        case 1, 2, 3, 4, 5 -> System.out.println("weekday");
+        case 6, 7          -> System.out.println("weekend");
+        default            -> System.out.println("there is a problem !!");
         }
     }
 }
