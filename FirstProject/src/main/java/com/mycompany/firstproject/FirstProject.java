@@ -16,23 +16,15 @@ public class FirstProject {
     public static void main(String[] args)
     {
         Scanner in = new Scanner(System.in).useLocale(Locale.US);
+        System.out.print("Please enter a number : ");
+        int num = in.nextInt();
+        int fac = 1;
         
-        float sum = 0;
-        float grade =0;
-        int count =0;
-        
-        while(grade != -1)
+        for (int j = 1; j <= num; j++)
         {
-            System.out.print("Enter grade # " + (count+1) + " : ");
-            grade = in.nextFloat();
-            
-            if(grade != -1)
-            {
-                sum += grade;
-                count++;
-            }
-            
+            fac *= j;           
         }
-        System.out.println("Average = " + sum/count);
+        
+        System.out.println("fac = " + fac);  
     }
 }
