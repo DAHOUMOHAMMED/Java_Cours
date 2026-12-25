@@ -7,6 +7,7 @@ package com.mycompany.firstproject;
 import java.util.Locale;
 import java.util.Scanner;
 import static java.lang.Math.*;
+import java.util.Arrays;
 
 /**
  *
@@ -14,26 +15,23 @@ import static java.lang.Math.*;
  */
 public class FirstProject {
     
-    static void fun(int number)
-    {
-        if(number == 0)
-            return;
-        else
-        {
-            System.out.println("" + number);
-            number--;
-            fun(number);
-            
-        }
-    }
-    
-    
     
    public static void main(String args[])
    {
-       fun(5);
+       int arr[] = {5,8,7,4,1,5,15};
+       Arrays.sort(arr);
+       int sum = 0;
+       for (int i : arr)
+       {
+        sum += i;   
+       }
        
+       for (int i : arr)
+       {
+           System.out.print(i + "  ");   
+       }
        
+       System.out.println("\nsum array = " + sum);
    }
    
 }
