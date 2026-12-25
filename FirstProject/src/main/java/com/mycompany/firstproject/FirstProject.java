@@ -14,20 +14,24 @@ import static java.lang.Math.*;
  */
 public class FirstProject {
     
-    static void sum(int n1 , int n2)
+    static void fun(int number)
     {
-        System.out.println("result = " + (n1+n2));
+        if(number == 0)
+            return;
+        else
+        {
+            System.out.println("" + number);
+            number--;
+            fun(number);
+            
+        }
     }
     
-    static void sum(float n1 , float n2)
-    {
-        System.out.println("result = " + (n1+n2));
-    }
+    
     
    public static void main(String args[])
    {
-       sum(3 , 2);
-       sum(3.2f , 2.4f);
+       fun(5);
        
        
    }
