@@ -6,20 +6,30 @@ package com.mycompany.firstproject;
 
 import java.util.Locale;
 import java.util.Scanner;
+import static java.lang.Math.*;
 
 /**
  *
  * @author fuji
  */
 public class FirstProject {
-
-    static int smallestNumber(int n1 , int n2 , int n3)
+    
+    static void sum(int n1 , int n2)
     {
-        return ((n1 < n2)&&(n1 < n3)) ? n1 : (n2 < n3) ? n2 : n3 ;
+        System.out.println("result = " + (n1+n2));
     }
-    public static void main(String[] args)
+    
+    static void sum(float n1 , float n2)
     {
-        
-        System.out.println("the smallest number is : " + smallestNumber(102,-8 ,4));  
+        System.out.println("result = " + (n1+n2));
     }
+    
+   public static void main(String args[])
+   {
+       sum(3 , 2);
+       sum(3.2f , 2.4f);
+       
+       
+   }
+   
 }
