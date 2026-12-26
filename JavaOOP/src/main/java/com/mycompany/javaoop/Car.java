@@ -14,6 +14,26 @@ public class Car {
     private float price;
     private int model;
 
+    public  Car(){
+        name = "No name";
+        maxSpeed = 0;
+        price = 0;
+        model = 0;
+    }
+    
+    public  Car(String name , int speed , float price , int model){
+        this.name = name;
+        this.maxSpeed = speed;
+        this.price = price;
+        this.model = model;
+    }
+    
+    public  void Display(){
+        System.out.println("name   : " + this.name);
+        System.out.println("price  : " + this.price);
+        System.out.println("speed  : " + this.maxSpeed);
+        System.out.println("model  : " + this.model);
+    }
     public String getName() {
         return name;
     }

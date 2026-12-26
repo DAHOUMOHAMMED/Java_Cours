@@ -12,12 +12,9 @@ public class Main {
     
     static  public void main(String args[])
     {
-        Car c1 = new Car();
-        c1.setModel(2010);
-        System.out.println(c1.getModel());
+        Car c1 = new Car("T-ROC",300,15000,2019);
         
-        c1.setModel(2015);
-        System.out.println(c1.getModel());
+        c1.Display();
         
         
     }
