@@ -13,6 +13,7 @@ public class Car {
     private int maxSpeed;
     private float price;
     private int model;
+    private static String country = "Maroc";
 
     public  Car(){
         name = "No name";
@@ -33,7 +34,14 @@ public class Car {
         System.out.println("price  : " + this.price);
         System.out.println("speed  : " + this.maxSpeed);
         System.out.println("model  : " + this.model);
+        System.out.println("country  : " + country);
     }
+    
+    public static void test(){
+        System.out.println("static function" );
+        
+    }
+    
     public String getName() {
         return name;
     }

@@ -16,6 +16,8 @@ public class Main {
         
         c1.Display();
         
+        Car.test();
+        
         
     }
 }
