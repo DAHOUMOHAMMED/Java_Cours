@@ -12,18 +12,20 @@ public class Employee {
     private String departement;
     private String address;
     private int yearOfBirth;
+     float salary;
     
     public Employee(){
         System.out.println("Default Constructor Employee");
     }
 
-    public Employee(String name, String emailAddress, String phone, String departement, String address, int yearOfBirth) {
+    public Employee(String name, String emailAddress, String phone, String departement, String address, int yearOfBirth, float salary) {
         this.name = name;
         this.emailAddress = emailAddress;
         this.phone = phone;
         this.departement = departement;
         this.address = address;
         this.yearOfBirth = yearOfBirth;
+        this.salary = salary;
     }
 
     public String getName() {
@@ -72,6 +74,14 @@ public class Employee {
 
     public void setYearOfBirth(int yearOfBirth) {
         this.yearOfBirth = yearOfBirth;
+    }
+
+    public float getSalary() {
+        return salary;
+    }
+
+    public void setSalary(float salary) {
+        this.salary = salary;
     }
     
     

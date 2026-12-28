@@ -10,6 +10,9 @@ public class Main {
     public static void main(String args[])
     {
         Developer d1 = new Developer();
-        d1.setName("Mohammed");
+        d1.setBonus(200);
+        d1.setSalary(2000);
+        
+        System.out.println(d1.getSalary());
     }
 }
