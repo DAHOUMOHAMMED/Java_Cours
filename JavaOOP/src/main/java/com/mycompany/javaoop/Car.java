@@ -29,6 +29,11 @@ public class Car {
         this.model = model;
     }
     
+    public void UpdateModel( int newmodel)
+    {
+        this.model = newmodel;
+    }
+    
     public  void Display(){
         System.out.println("name   : " + this.name);
         System.out.println("price  : " + this.price);

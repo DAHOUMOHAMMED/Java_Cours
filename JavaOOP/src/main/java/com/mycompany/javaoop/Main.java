@@ -4,20 +4,12 @@
  */
 package com.mycompany.javaoop;
 
-/**
- *
- * @author fuji
- */
+
 public class Main {
     
-    static  public void main(String args[])
+    public static void main(String args[])
     {
-        Car c1 = new Car("T-ROC",300,15000,2019);
-        
-        c1.Display();
-        
-        Car.test();
-        
-        
+        Developer d1 = new Developer();
+        d1.setName("Mohammed");
     }
 }
