@@ -13,8 +13,8 @@ public class Developer extends Employee{
         System.out.println("Default Constructor Developer");
     }
 
-    public Developer(String projectName, String name, String emailAddress, String phone, String departement, String address, int yearOfBirth , float salary) {
-        super(name, emailAddress, phone, departement, address, yearOfBirth ,salary );
+    public Developer(String projectName, String name, String emailAddress, String phone, String departement, String address, int yearOfBirth , float salary , int NUMBER_ID) {
+        super(name, emailAddress, phone, departement, address, yearOfBirth ,salary ,NUMBER_ID);
         this.salary += bonus;
         this.projectName = projectName;
     }
