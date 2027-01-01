@@ -4,13 +4,26 @@
  */
 package com.mycompany.javaoop;
 
+import java.util.ArrayList;
+
 
 public class Main {
     
     public static void main(String args[])
     {
-        Employee emp1 = new Employee();
+        ArrayList<Integer> list = new ArrayList();
+        list.add(10);
+        list.add(20);
+        list.add(30);
+        list.add(0, 99);
+        System.out.println(list);
         
-        System.out.println(emp1.getNUMBER_ID());
+        ArrayList<Integer> list2 = new ArrayList();
+        
+        list2.add(15);
+        list2.addAll(list);
+        
+        System.out.println(list2);
+        
     }
 }
