@@ -11,10 +11,9 @@ public class Main {
     
     public static void main(String args[])
     {
-        
-        BMW t_Roc = new BMW("T_Roc" , 350 , 16000);
-        t_Roc.autoPilot();
-        System.out.println(t_Roc.getMaxSpeed());
+        CarV1 C1 = new CarV1();
+        C1.drive();
+        C1.destination("10");
         
     }
 }
